@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#2B1B12"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="#C8A24A" stroke-width="1.5" stroke-opacity="0.6"/>
+  <!-- 8-pointed Najdi star frame -->
+  <path d="M32 8L37.8 20.2L51 18L43.8 29.8L55 36L42.2 40.5L46 53L34 45.8L26 55L24.5 41.8L12 44L19.5 32.5L9 26L21.8 21.5L18 9L30 16.2L32 8Z" stroke="#C8A24A" stroke-width="1.2" stroke-opacity="0.35"/>
+  <!-- Stylized Dallah / Coffee Cup & Bean -->
+  <path d="M22 28C22 22.477 26.477 18 32 18C37.523 18 42 22.477 42 28V35C42 40.523 37.523 45 32 45C26.477 45 22 40.523 22 35V28Z" stroke="#C8A24A" stroke-width="2.2"/>
+  <path d="M32 18C29.5 23 34.5 29 32 35C30.2 39.2 31.5 42.5 32 45" stroke="#C8A24A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 14C25 12 27 11 27 9M32 13C32 11 34 10 34 8M39 14C39 12 41 11 41 9" stroke="#F6EEDF" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.85"/>
+</svg>

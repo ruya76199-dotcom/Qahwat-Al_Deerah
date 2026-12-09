@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="قهوة الديرة — كافيه ومطعم فاخر في الرياض يجمع بين القهوة المختصة وكرم الضيافة السعودية الأصيلة في أجواء عصرية هادئة.">
+  <meta name="theme-color" content="#2B1B12">
+  <title>قهوة الديرة | كافيه ومطعم فاخر في الرياض</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1. الشريط العلوي الثابت -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero" class="brand" aria-label="قهوة الديرة">
+        <img src="assets/logo.svg" alt="شعار قهوة الديرة" class="brand-logo" width="42" height="42">
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="brandName">قهوة الديرة</span>
+          <span class="brand-sub" data-i18n="brandTag">الرياض • منذ ٢٠١٤</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="التنقل الرئيسي">
+        <a href="#hero" class="nav-link active" data-i18n="navHome">الرئيسية</a>
+        <a href="#menu" class="nav-link" data-i18n="navMenu">القائمة</a>
+        <a href="#story" class="nav-link" data-i18n="navStory">قصتنا</a>
+        <a href="#gallery" class="nav-link" data-i18n="navGallery">المعرض</a>
+        <a href="#branches" class="nav-link" data-i18n="navBranches">الفروع</a>
+        <a href="#booking" class="nav-link nav-cta" data-i18n="navBooking">احجز</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="تبديل اللغة">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
+          </svg>
+          <span id="langLabel">EN</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main>
+    <!-- 2. الهيرو بملء الشاشة -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1600&q=80"
+          alt="أجواء قهوة الديرة الفاخرة"
+          class="hero-bg"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+        <div class="hero-pattern" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <span class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          <span data-i18n="heroBadge">كافيه ومطعم فاخر • الرياض</span>
+        </span>
+        <h1 class="hero-title reveal" data-i18n="heroTitle">نبدأ يومك على أصولها</h1>
+        <p class="hero-desc reveal" data-i18n="heroDesc">
+          تجربة قهوة مختصة ومأكولات راقية تمزج بين روح الضيافة السعودية الأصيلة وفخامة التصميم النجدي المعاصر في قلب الرياض.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#menu" class="btn btn-gold" data-i18n="heroBtnMenu">تصفح القائمة</a>
+          <a href="#booking" class="btn btn-outline-light" data-i18n="heroBtnBook">احجز طاولتك</a>
+        </div>
+      </div>
+
+      <a href="#features" class="scroll-indicator" aria-label="انتقل للأسفل">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- 3. شريط المزايا السريع -->
+    <section class="features-strip" id="features" aria-label="مزايا قهوة الديرة">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 13h14v7a7 7 0 0 1-14 0v-7Z"></path>
+                <path d="M21 15h2.5a3 3 0 0 1 0 6H21"></path>
+                <path d="M5 27h18"></path>
+                <path d="M11 8c0-1.5 1.5-2 1.5-3.5M16 8c0-1.5 1.5-2 1.5-3.5"></path>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h2 class="feature-title" data-i18n="feat1Title">قهوة مختصة</h2>
+              <p class="feature-desc" data-i18n="feat1Desc">محاصيل مختارة محمصة بعناية يومياً</p>
+            </div>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 20c0-5.5 4.5-10 10-10s10 4.5 10 10v3H6v-3Z"></path>
+                <path d="M4 26h24"></path>
+                <path d="M16 6v4"></path>
+                <circle cx="16" cy="5" r="1.5"></circle>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h2 class="feature-title" data-i18n="feat2Title">حلويات طازجة</h2>
+              <p class="feature-desc" data-i18n="feat2Desc">مخبوزات وحلويات شرقية وغربية يومياً</p>
+            </div>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 17v-3a3 3 0 0 1 3-3h16a3 3 0 0 1 3 3v3"></path>
+                <path d="M4 17h24v5H4v-5Z"></path>
+                <path d="M7 22v4M25 22v4"></path>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h2 class="feature-title" data-i18n="feat3Title">جلسات عائلية</h2>
+              <p class="feature-desc" data-i18n="feat3Desc">خصوصية وهدوء بتصاميم فاخرة مريحة</p>
+            </div>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.5a16 16 0 0 1 22 0"></path>
+                <path d="M8.8 16.5a10.5 10.5 0 0 1 14.4 0"></path>
+                <path d="M12.6 20.5a5 5 0 0 1 6.8 0"></path>
+                <circle cx="16" cy="24.5" r="1.4" fill="currentColor"></circle>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h2 class="feature-title" data-i18n="feat4Title">واي فاي مجاني</h2>
+              <p class="feature-desc" data-i18n="feat4Desc">إنترنت فائق السرعة للعمل والاجتماعات</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. قائمة الطعام التفاعلية -->
+    <section class="section menu-section" id="menu">
+      <div class="sadu-divider" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="menuEyebrow">مختاراتنا الفاخرة</span>
+          <h2 class="section-title" data-i18n="menuTitle">قائمة قهوة الديرة</h2>
+          <p class="section-subtitle" data-i18n="menuSubtitle">
+            تشكيلة متجددة من القهوة المختصة، الفطور الفاخر، الحلويات المحضّرة طازجاً، والأطباق الرئيسية.
+          </p>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="أقسام القائمة">
+          <button type="button" class="menu-tab active" role="tab" aria-selected="true" data-category="specialty" data-i18n="tabSpecialty">قهوة مختصة</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="cold" data-i18n="tabCold">مشروبات باردة</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="breakfast" data-i18n="tabBreakfast">فطور</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="desserts" data-i18n="tabDesserts">حلويات</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="mains" data-i18n="tabMains">أطباق رئيسية</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 5. قصتنا -->
+    <section class="section story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="story-frame">
+            <img
+              src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80"
+              alt="تحضير القهوة المختصة في قهوة الديرة"
+              loading="lazy"
+            >
+            <div class="story-badge-card">
+              <span class="story-badge-year">2014</span>
+              <span class="story-badge-text" data-i18n="storySince">تأسست في الرياض</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-content reveal">
+          <span class="section-eyebrow" data-i18n="storyEyebrow">قصتنا</span>
+          <h2 class="section-title" data-i18n="storyTitle">شغف القهوة وكرم الضيافة السعودية</h2>
+          <p class="story-paragraph" data-i18n="storyP1">
+            بدأت رحلة «قهوة الديرة» من حلم بسيط في قلب الرياض: أن نصنع مكاناً يلتقي فيه عبق الهيل والقهوة السعودية الأصيلة مع دقة التحميص الحديث للبن المختص، وسط أجواء دافئة تليق بضيوفنا.
+          </p>
+          <p class="story-paragraph" data-i18n="storyP2">
+            ننتقي محاصيلنا من أفضل المزارع العالمية ونحمصها على دفعات صغيرة لنضمن نقاء النكهة، بينما يُعد مطبخنا أطباق الفطور والحلويات الفاخرة يومياً بمكونات طازجة وحرفية عالية.
+          </p>
+
+          <div class="story-stats" id="storyStats">
+            <div class="stat-box">
+              <div class="stat-value">
+                <span class="stat-plus">+</span><span class="counter" data-target="12">0</span>
+              </div>
+              <span class="stat-label" data-i18n="statYears">سنوات الخبرة</span>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">
+                <span class="stat-plus">+</span><span class="counter" data-target="18">0</span>
+              </div>
+              <span class="stat-label" data-i18n="statBeans">أنواع البن</span>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">
+                <span class="stat-plus">+</span><span class="counter" data-target="45000">0</span>
+              </div>
+              <span class="stat-label" data-i18n="statClients">عملاء سعداء</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. معرض الصور -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="galleryEyebrow">لقطات من الديرة</span>
+          <h2 class="section-title" data-i18n="galleryTitle">معرض الأجواء والمذاق</h2>
+          <p class="section-subtitle" data-i18n="gallerySubtitle">
+            نظرة على تفاصيل الضيافة، تحضير القهوة، وزوايا جلساتنا الهادئة في فروعنا بالرياض.
+          </p>
+        </div>
+
+        <div class="masonry-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. آراء العملاء -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="reviewsEyebrow">قالوا عنا</span>
+          <h2 class="section-title" data-i18n="reviewsTitle">آراء ضيوفنا</h2>
+        </div>
+
+        <div class="reviews-slider reveal" id="reviewsSlider">
+          <div class="reviews-viewport">
+            <div class="reviews-track" id="reviewsTrack"></div>
+          </div>
+
+          <div class="reviews-controls">
+            <button type="button" class="slider-btn" id="reviewPrev" aria-label="السابق">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+            <div class="reviews-dots" id="reviewsDots"></div>
+            <button type="button" class="slider-btn" id="reviewNext" aria-label="التالي">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. الفروع والمواعيد -->
+    <section class="section branches-section" id="branches">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="branchesEyebrow">زورونا في الرياض</span>
+          <h2 class="section-title" data-i18n="branchesTitle">فروعنا وساعات العمل</h2>
+          <p class="section-subtitle" data-i18n="branchesSubtitle">
+            ثلاثة فروع راقية في أحياء الرياض، تتجدد حالة العمل بها لحظياً حسب توقيت مدينة الرياض.
+          </p>
+        </div>
+
+        <div class="branches-grid" id="branchesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. حجز طاولة -->
+    <section class="section booking-section" id="booking">
+      <div class="container booking-wrapper">
+        <div class="booking-info reveal">
+          <span class="section-eyebrow" data-i18n="bookingEyebrow">احجز تجربتك</span>
+          <h2 class="section-title" data-i18n="bookingTitle">احجز طاولتك مسبقاً</h2>
+          <p class="booking-desc" data-i18n="bookingDesc">
+            سواءً كنت تخطط لاجتماع عمل صباحي هادئ، أو جلسة عائلية مسائية دافئة، يسعدنا تجهيز طاولتك في الفرع الذي تفضله.
+          </p>
+          <ul class="booking-highlights">
+            <li>
+              <span class="highlight-icon" aria-hidden="true">✦</span>
+              <span data-i18n="bookingPoint1">جلسات داخلية فاخرة وتراس خارجي مكيف</span>
+            </li>
+            <li>
+              <span class="highlight-icon" aria-hidden="true">✦</span>
+              <span data-i18n="bookingPoint2">خيار التجهيز للمناسبات والاجتماعات الخاصة</span>
+            </li>
+            <li>
+              <span class="highlight-icon" aria-hidden="true">✦</span>
+              <span data-i18n="bookingPoint3">تأكيد فوري عبر الواتساب بضغطة زر</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="booking-card reveal">
+          <form id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="guestName" data-i18n="lblName">الاسم الكامل</label>
+                <input type="text" id="guestName" name="guestName" placeholder="مثال: عبدالله السديري" required autocomplete="name">
+                <small class="error-msg" id="errName"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="guestPhone" data-i18n="lblPhone">رقم الجوال (+966)</label>
+                <input type="tel" id="guestPhone" name="guestPhone" dir="ltr" placeholder="+966 5X XXX XXXX" required autocomplete="tel">
+                <small class="error-msg" id="errPhone"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingDate" data-i18n="lblDate">التاريخ</label>
+                <input type="date" id="bookingDate" name="bookingDate" required>
+                <small class="error-msg" id="errDate"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingTime" data-i18n="lblTime">الوقت</label>
+                <input type="time" id="bookingTime" name="bookingTime" value="19:30" required>
+                <small class="error-msg" id="errTime"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="guestCount" data-i18n="lblGuests">عدد الأشخاص</label>
+                <select id="guestCount" name="guestCount" required>
+                  <option value="" disabled selected data-i18n="optSelectGuests">اختر العدد</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                  <option value="7">7</option>
+                  <option value="8+">8+</option>
+                </select>
+                <small class="error-msg" id="errGuests"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingBranch" data-i18n="lblBranch">الفرع</label>
+                <select id="bookingBranch" name="bookingBranch" required>
+                  <option value="" disabled selected data-i18n="optSelectBranch">اختر الفرع</option>
+                  <option value="olaya" data-i18n="branchOptOlaya">فرع حي العليا</option>
+                  <option value="nakheel" data-i18n="branchOptNakheel">فرع حي النخيل</option>
+                  <option value="malqa" data-i18n="branchOptMalqa">فرع حي الملقا</option>
+                </select>
+                <small class="error-msg" id="errBranch"></small>
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="bookingNotes" data-i18n="lblNotes">ملاحظات إضافية (اختياري)</label>
+                <textarea id="bookingNotes" name="bookingNotes" rows="3" placeholder="مثال: جلسة عائلية هادئة، أو طلب تجهيز خاص"></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-block" data-i18n="btnSubmitBooking">إرسال طلب الحجز</button>
+          </form>
+
+          <div class="booking-success hidden" id="bookingSuccess" role="status" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3 data-i18n="successTitle">تم استلام تفاصيل حجزك بنجاح</h3>
+            <p class="success-summary" id="bookingSummary"></p>
+            <div class="success-actions">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="whatsappConfirmBtn">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.76 14.07c-.24.68-1.4 1.3-1.94 1.38-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.63-.6-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+                </svg>
+                <span data-i18n="btnConfirmWhatsapp">تأكيد عبر واتساب</span>
+              </a>
+              <button type="button" class="btn btn-outline-dark" id="newBookingBtn" data-i18n="btnNewBooking">حجز آخر</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. الفوتر -->
+  <footer class="footer">
+    <div class="sadu-divider" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand">
+          <img src="assets/logo.svg" alt="قهوة الديرة" class="brand-logo" width="44" height="44">
+          <div class="brand-text">
+            <span class="brand-title" data-i18n="brandName">قهوة الديرة</span>
+            <span class="brand-sub" data-i18n="brandTag">الرياض • منذ ٢٠١٤</span>
+          </div>
+        </a>
+        <p class="footer-desc" data-i18n="footerDesc">
+          وجهة القهوة المختصة والمذاق الفاخر في الرياض، حيث تلتقي الأصالة السعودية بالتجربة العصرية الهادئة.
+        </p>
+        <div class="social-links" aria-label="حسابات التواصل الاجتماعي">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg>
+          </a>
+          <a href="https://snapchat.com" target="_blank" rel="noopener noreferrer" aria-label="Snapchat" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3 0-5 2.2-5 5.3v1.5c-.8.2-1.5.5-1.5 1.1 0 .5.7.9 1.4 1.1-.3 1.4-1.6 2.9-3.4 3.5-.3.1-.5.4-.4.7.2.7 1.7 1 2.7 1.2.3.1.4.8.7 1.1.4.4 1.3.1 2.2.1 1 0 1.8.9 3.3.9s2.3-.9 3.3-.9c.9 0 1.8.3 2.2-.1.3-.3.4-1 .7-1.1 1-.2 2.5-.5 2.7-1.2.1-.3-.1-.6-.4-.7-1.8-.6-3.1-2.1-3.4-3.5.7-.2 1.4-.6 1.4-1.1 0-.6-.7-.9-1.5-1.1V8.3C17 5.2 15 3 12 3Z"/></svg>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.81a8.24 8.24 0 0 0 4.76 1.5V6.87a4.83 4.83 0 0 1-1-.18Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footerLinksTitle">روابط سريعة</h3>
+        <ul class="footer-links">
+          <li><a href="#hero" data-i18n="navHome">الرئيسية</a></li>
+          <li><a href="#menu" data-i18n="navMenu">القائمة</a></li>
+          <li><a href="#story" data-i18n="navStory">قصتنا</a></li>
+          <li><a href="#gallery" data-i18n="navGallery">المعرض</a></li>
+          <li><a href="#branches" data-i18n="navBranches">الفروع</a></li>
+          <li><a href="#booking" data-i18n="navBooking">احجز</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footerContactTitle">التواصل والضيافة</h3>
+        <ul class="footer-contact">
+          <li data-i18n="footerCity">المملكة العربية السعودية — الرياض</li>
+          <li><a href="tel:+966114802020" dir="ltr">+966 11 480 2020</a></li>
+          <li><a href="mailto:hello@qahwataldeerah.sa">hello@qahwataldeerah.sa</a></li>
+          <li data-i18n="footerHours">يومياً: ٦:٣٠ صباحاً — ١:٠٠ بعد منتصف الليل</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p data-i18n="copyright">© 2026 قهوة الديرة. جميع الحقوق محفوظة.</p>
+        <p class="credit">
+          <span data-i18n="designedBy">تصميم</span>
+          <a href="#hero" class="credit-link" data-i18n="agencyName">استوديو الديرة الرقمي</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox لمعرض الصور -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="عرض الصورة">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="إغلاق">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="الصورة السابقة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg">
+      <figcaption class="lightbox-caption">
+        <span id="lightboxCaption"></span>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="الصورة التالية">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+  </div>
+
+  <!-- زر واتساب العائم -->
+  <a
+    href="https://wa.me/966500000000"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    id="floatingWhatsapp"
+    aria-label="تواصل معنا عبر واتساب"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.76 14.07c-.24.68-1.4 1.3-1.94 1.38-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.63-.6-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+    </svg>
+  </a>
+
+  <!-- زر الرجوع للأعلى -->
+  <button type="button" class="scroll-top" id="scrollTopBtn" aria-label="العودة للأعلى">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

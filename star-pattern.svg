@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <g stroke="#C8A24A" stroke-width="0.9" stroke-opacity="0.16">
+    <!-- 8-point geometric star tile -->
+    <rect x="28" y="28" width="64" height="64"/>
+    <rect x="28" y="28" width="64" height="64" transform="rotate(45 60 60)"/>
+    <circle cx="60" cy="60" r="14"/>
+    <path d="M60 0V14M60 106V120M0 60H14M106 60H120"/>
+    <path d="M0 0L18 18M120 0L102 18M0 120L18 102M120 120L102 102"/>
+  </g>
+</svg>
